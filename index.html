@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Codes de Triche pour le Jeu Dino</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            color: #1e293b;
+            transition: background-color 0.5s, color 0.5s;
+        }
+        body.dark {
+            background-color: #1a202c;
+            color: #e2e8f0;
+        }
+        .container {
+            max-width: 960px;
+            margin: auto;
+            padding: 2rem;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            transition: transform 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        body.dark .card {
+            background-color: #2d3748;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+        body.dark .card:hover {
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+        }
+        .code-block {
+            background-color: #e2e8f0;
+            color: #2d3748;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            font-family: monospace;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            font-size: 0.875rem;
+            overflow-x: auto;
+            flex-grow: 1;
+            transition: background-color 0.5s, color 0.5s;
+        }
+        body.dark .code-block {
+            background-color: #4a5568;
+            color: #f7fafc;
+        }
+        .copy-btn {
+            background-color: #3b82f6;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-weight: bold;
+            transition: background-color 0.3s;
+            cursor: pointer;
+        }
+        .copy-btn:hover {
+            background-color: #2563eb;
+        }
+        #modeToggle {
+            background: #cbd5e0;
+            border-radius: 9999px;
+            width: 4rem;
+            height: 2rem;
+            display: flex;
+            align-items: center;
+            padding: 0.25rem;
+            cursor: pointer;
+            transition: background 0.5s;
+        }
+        #modeToggle .toggle-ball {
+            background-color: #ffffff;
+            border-radius: 50%;
+            width: 1.5rem;
+            height: 1.5rem;
+            transition: transform 0.5s, background-color 0.5s;
+        }
+        body.dark #modeToggle {
+            background: #4a5568;
+        }
+        body.dark #modeToggle .toggle-ball {
+            transform: translateX(2rem);
+            background-color: #cbd5e0;
+        }
+        
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center justify-center p-4">
+
+    <div class="container">
+        <header class="text-center mb-12 relative">
+            <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Codes de Triche pour le Jeu Dino</h1>
+            <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                Maîtrisez le jeu du dinosaure de Google avec ces codes pour l'invincibilité, la vitesse et plus encore.
+            </p>
+            <div id="modeToggle" class="absolute top-0 right-0 mt-2 mr-2 md:mt-4 md:mr-4">
+                <div class="toggle-ball"></div>
+            </div>
+        </header>
+
+        <!-- Section: Comment l'activer -->
+        <div class="card mb-12">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4">Comment l'activer ?</h2>
+            <p class="text-gray-600 mb-6">
+                Pour utiliser ces codes, vous devez d'abord ouvrir la **console de développement** de votre navigateur. Suivez ces étapes simples :
+            </p>
+            <ol class="list-decimal list-inside text-gray-600 space-y-3">
+                <li>Ouvrez le jeu Dino sur Chrome (hors ligne ou via `chrome://dino`).</li>
+                <li>Faites un clic droit n'importe où sur la page et sélectionnez **"Inspecter"**.</li>
+                <li>Dans la fenêtre qui apparaît, cliquez sur l'onglet **"Console"**.</li>
+                <li>Copiez le code de votre choix ci-dessous, collez-le dans la console et appuyez sur **Entrée**.</li>
+            </ol>
+        </div>
+
+        <!-- Section: Codes Essentiels -->
+        <h2 class="text-2xl font-bold mb-6 text-center">Codes Essentiels</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Invincibilité</h3>
+                <p class="text-sm text-gray-500 mb-4">Rend le dinosaure invincible.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.gameOver = function() {}</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Désactiver l'invincibilité</h3>
+                <p class="text-sm text-gray-500 mb-4">Permet de rejouer normalement.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.gameOver = Runner.instance_.origGameOver</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Vitesse du jeu</h3>
+                <p class="text-sm text-gray-500 mb-4">Augmente la vitesse du jeu. Remplacez 1000 par la valeur souhaitée.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.setSpeed(1000)</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Saut ultra-haut</h3>
+                <p class="text-sm text-gray-500 mb-4">Permet au dinosaure de sauter beaucoup plus haut.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.setJumpVelocity(500)</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Arrêter le jeu</h3>
+                <p class="text-sm text-gray-500 mb-4">Met le jeu en pause instantanément.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.stop()</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Démarrer le jeu</h3>
+                <p class="text-sm text-gray-500 mb-4">Relance le jeu après une pause.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.play()</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Score personnalisé</h3>
+                <p class="text-sm text-gray-500 mb-4">Définit votre score à la valeur de votre choix. Remplacez 5000.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.distanceRan = 5000 / Runner.instance_.distanceMeter.config.COEFFICIENT</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Score infini</h3>
+                <p class="text-sm text-gray-500 mb-4">Le score augmente tout seul.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.distanceMeter.update = function() {this.set(this.get + 100);}</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Augmenter les points par seconde</h3>
+                <p class="text-sm text-gray-500 mb-4">Le score augmente plus vite. Remplacez 10 par la valeur souhaitée.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.distanceMeter.config.COEFFICIENT = 10</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Codes Avancés -->
+        <h2 class="text-2xl font-bold mb-6 text-center">Codes Avancés</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Mode automatique (Bot)</h3>
+                <p class="text-sm text-gray-500 mb-4">Le dino saute tout seul. Pour l'arrêter : `clearInterval(dinoBot)`.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">let dinoBot;
+dinoBot = setInterval(() => {
+  if (Runner.instance_.horizon.obstacles.length > 0) {
+    const obstacle = Runner.instance_.horizon.obstacles[0];
+    const dino = Runner.instance_.tRex;
+    const distance = obstacle.xPos - dino.xPos;
+    if (distance <= 150 && !dino.jumping) {
+      dino.startJump();
+    }
+  }
+}, 10);</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Saut illimité</h3>
+                <p class="text-sm text-gray-500 mb-4">Permet au dino de sauter en l'air plusieurs fois, sans atterrir.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.isGrounded = function() { return true; }</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Modifier la gravité</h3>
+                <p class="text-sm text-gray-500 mb-4">Change l'effet de la gravité. Remplacez 5 par une valeur plus ou moins élevée.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.setGravity(5)</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Désactiver les ptérodactyles</h3>
+                <p class="text-sm text-gray-500 mb-4">Les ptérodactyles n'apparaîtront plus dans le jeu.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.horizon.config.MAX_PTERODACTYL_DISTANCE = -1</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Désactiver les obstacles</h3>
+                <p class="text-sm text-gray-500 mb-4">Les obstacles ne s'affichent plus.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.horizon.obstacles = []</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Créer des cactus</h3>
+                <p class="text-sm text-gray-500 mb-4">Ajoute des cactus sur le chemin (pour les tests).</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.horizon.addObstacle('CACTUS_BIG', 1, true)</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Désactiver le saut</h3>
+                <p class="text-sm text-gray-500 mb-4">Le dinosaure ne peut plus sauter du tout.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.startJump = function() {}</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Enlever les nuages</h3>
+                <p class="text-sm text-gray-500 mb-4">Les nuages ne s'affichent plus à l'écran.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.horizon.clouds = []</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Accélérer le temps</h3>
+                <p class="text-sm text-gray-500 mb-4">Fait que les jours et les nuits passent plus vite. Remplacez 10 par une valeur plus ou moins élevée.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.horizon.config.MAX_BG_OFFSET = 10</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Codes Expérimentaux -->
+        <h2 class="text-2xl font-bold mb-6 text-center">Codes Expérimentaux</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Vitesse aléatoire</h3>
+                <p class="text-sm text-gray-500 mb-4">Change la vitesse du jeu à des intervalles aléatoires. Pour arrêter : `clearInterval(randomSpeed)`.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">let randomSpeed = setInterval(() => {
+  Runner.instance_.setSpeed(Math.random() * 200 + 10);
+}, 2000);</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Dinosaure en constante croissance</h3>
+                <p class="text-sm text-gray-500 mb-4">Le dinosaure grandit à chaque saut.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.startJump = (function(original) {
+  return function() {
+    original.apply(this, arguments);
+    this.scale = (this.scale || 1) * 1.05;
+    this.updateSprite();
+  }
+})(Runner.instance_.tRex.startJump);</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Dinosaure qui rétrécit</h3>
+                <p class="text-sm text-gray-500 mb-4">Le dinosaure diminue de taille à chaque saut.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.startJump = (function(original) {
+  return function() {
+    original.apply(this, arguments);
+    this.scale = (this.scale || 1) * 0.95;
+    this.updateSprite();
+  }
+})(Runner.instance_.tRex.startJump);</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Saut auto sur clic</h3>
+                <p class="text-sm text-gray-500 mb-4">Le dinosaure saute lorsque vous cliquez n'importe où sur l'écran.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">document.addEventListener('click', Runner.instance_.tRex.startJump.bind(Runner.instance_.tRex));</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">T-Rex déchaîné</h3>
+                <p class="text-sm text-gray-500 mb-4">Le dinosaure saute à des intervalles aléatoires et s'accroupit. Pour arrêter : `clearInterval(dinoRampage)`.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">let dinoRampage = setInterval(() => {
+    if (Math.random() < 0.5) Runner.instance_.tRex.startJump();
+    else Runner.instance_.tRex.setDuck(true);
+}, 200);</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Désactiver le son</h3>
+                <p class="text-sm text-gray-500 mb-4">Le jeu devient silencieux.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.sound = { play: function() {} };</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Section: Effets visuels -->
+        <h2 class="text-2xl font-bold mb-6 text-center">Effets visuels</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Effet arc-en-ciel</h3>
+                <p class="text-sm text-gray-500 mb-4">Rend l'écran arc-en-ciel. Pour l'arrêter : `clearInterval(rainbowEffect)`.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">let hue = 0;
+let rainbowEffect = setInterval(() => {
+  document.body.style.filter = `hue-rotate(${hue}deg)`;
+  hue = (hue + 1) % 360;
+}, 10);</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Effet flou</h3>
+                <p class="text-sm text-gray-500 mb-4">Rend l'écran flou. Remplacez 5px par la valeur de flou souhaitée. Pour l'arrêter : `document.body.style.filter = 'none'`.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">document.body.style.filter = 'blur(5px)'</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Dino géant</h3>
+                <p class="text-sm text-gray-500 mb-4">Rend le dinosaure beaucoup plus grand. Remplacez 2 par la taille souhaitée.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.scale = 2;</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Dino miniature</h3>
+                <p class="text-sm text-gray-500 mb-4">Rend le dinosaure plus petit.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.tRex.scale = 0.5;</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Ralenti</h3>
+                <p class="text-sm text-gray-500 mb-4">Le jeu est ralenti, idéal pour les gros scores. Remplacez 0.5 par la vitesse souhaitée.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.setSpeed(Runner.instance_.currentSpeed * 0.5)</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Accéléré</h3>
+                <p class="text-sm text-gray-500 mb-4">Le jeu est accéléré. Remplacez 2 par la vitesse souhaitée.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.setSpeed(Runner.instance_.currentSpeed * 2)</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Fond transparent</h3>
+                <p class="text-sm text-gray-500 mb-4">Rend l'arrière-plan du jeu transparent.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.canvas.style.backgroundColor = 'transparent'</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Nuages aléatoires</h3>
+                <p class="text-sm text-gray-500 mb-4">Crée des nuages à des intervalles aléatoires. Pour arrêter : `clearInterval(cloudBot)`.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">let cloudBot = setInterval(() => {
+    Runner.instance_.horizon.addCloud();
+}, 1000);</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Changer les couleurs du sol</h3>
+                <p class="text-sm text-gray-500 mb-4">Modifie la couleur du sol. Remplacez '#f00' par le code de couleur de votre choix.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">Runner.instance_.ground.spriteDef.img.style.backgroundColor = '#f00'</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+            <div class="card">
+                <h3 class="text-xl font-semibold mb-2">Effet 3D (Rotation)</h3>
+                <p class="text-sm text-gray-500 mb-4">Fait pivoter la page. Pour arrêter : `document.body.style.transform = 'none'`.</p>
+                <div class="flex flex-col space-y-2 flex-grow">
+                    <pre class="code-block flex-grow">document.body.style.transform = 'rotateY(10deg)'</pre>
+                    <button class="copy-btn self-end">Copier</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="messageBox" class="fixed bottom-4 right-4 p-4 bg-green-500 text-white rounded-lg shadow-xl hidden z-50">
+            Code copié !
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const copyButtons = document.querySelectorAll('.copy-btn');
+            const messageBox = document.getElementById('messageBox');
+            const modeToggle = document.getElementById('modeToggle');
+            const body = document.body;
+
+            modeToggle.addEventListener('click', () => {
+                body.classList.toggle('dark');
+            });
+
+            copyButtons.forEach(button => {
+                button.addEventListener('click', () => {
+                    const codeBlock = button.previousElementSibling;
+                    const code = codeBlock.textContent.trim();
+                    navigator.clipboard.writeText(code)
+                        .then(() => {
+                            messageBox.classList.remove('hidden');
+                            setTimeout(() => {
+                                messageBox.classList.add('hidden');
+                            }, 2000);
+                        })
+                        .catch(err => {
+                            console.error('Erreur de copie : ', err);
+                        });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
+
